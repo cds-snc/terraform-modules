@@ -4,13 +4,13 @@ This module will create an RDS Cluster with an optional RDS Proxy to manage conn
 
 | Name | Version |
 |------|---------|
-| <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 6.15.0 |
+| <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 6.15.0, <= 6.75.0 |
 
 ## Providers
 
 | Name | Version |
 |------|---------|
-| <a name="provider_aws"></a> [aws](#provider\_aws) | >= 6.15.0 |
+| <a name="provider_aws"></a> [aws](#provider\_aws) | >= 6.15.0, <= 6.75.0 |
 | <a name="provider_random"></a> [random](#provider\_random) | n/a |
 
 ## Modules
