@@ -27,10 +27,10 @@ jobs:
       uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
 
     - name: Setup terraform tools
-      uses: cds-snc/terraform-tools-setup@36df0d7572a15921998170395475093c183d720a # v1.3.0
+      uses: cds-snc/terraform-tools-setup@f174437d0bea50dbbbbe50678eede73ba899a22b # v1.3.1
 
     - name: Configure AWS credentials using OIDC
-      uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # v6.3.2
+      uses: aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739 # v6.3.3
       with:
         role-to-assume: arn:aws:iam::124044056575:role/terraform-modules-plan
         role-session-name: TFPlan
